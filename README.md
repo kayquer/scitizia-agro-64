@@ -6,6 +6,8 @@
 
 **Scitizia: 64-bit agro** is a free pack of 34 low poly models of Brazilian farming with the retro look of 64-bit consoles: a sugarcane mill, a sugarcane road train, a sugarcane harvester and haul-out wagon, a combine harvester, a grain cart, a tractor with planter, a self-propelled sprayer, a crop duster plane, a spraying drone and a center pivot, plus a grain warehouse, grain dryer, silo bag, grain train, cattle corral, cattle truck, coffee drying yard and storehouse, a seedling nursery and rural roadside buildings (shop, chapel, school and tire repair shop). They are the same models used in the fields and roads of the rally game **Kaltror Rally**, assembled by the game's own code. Generic designs with no manufacturer branding; signs are blank.
 
+⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/scitizia-agro-64)** (free, optional donation)
+
 ## At a glance
 
 | | |

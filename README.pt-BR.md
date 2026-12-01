@@ -6,6 +6,8 @@
 
 **Scitizia: agro 64 bits** é um pacote gratuito de 34 modelos low poly do agro brasileiro, com o visual retrô dos consoles de 64 bits: a usina de cana, o treminhão canavieiro, a colhedora de cana e o transbordo, a colhedora de grãos, a carreta graneleira, o trator com plantadeira, o pulverizador autopropelido, o avião agrícola, o drone de pulverização e o pivô central, além de armazém, secador, silo-bolsa, trem graneleiro, curral, caminhão boiadeiro, terreiro e tulha de café, viveiro de mudas e a beira de estrada rural (venda, capela, escola e borracharia). São os mesmos modelos das lavouras e estradas do jogo de rali **Kaltror Rally**, montados pelo próprio código do jogo. Nomes genéricos, sem marca de fabricante; placas em branco.
 
+⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/scitizia-agro-64)** (grátis, doação opcional)
+
 ## Resumo
 
 | | |
