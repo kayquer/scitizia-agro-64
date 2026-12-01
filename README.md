@@ -2,6 +2,8 @@
 
 🇬🇧 English · **🇧🇷 [Leia em português](README.pt-BR.md)**
 
+![Cover: low poly sugarcane mill, road train, harvesters, tractor, sprayer, center pivot, crop duster plane and drone on grass](docs/capa-agro-64.jpg)
+
 ![Mosaic with the 34 models in the pack](docs/todos.jpg)
 
 **Scitizia: 64-bit agro** is a free pack of 34 low poly models of Brazilian farming with the retro look of 64-bit consoles: a sugarcane mill, a sugarcane road train, a sugarcane harvester and haul-out wagon, a combine harvester, a grain cart, a tractor with planter, a self-propelled sprayer, a crop duster plane, a spraying drone and a center pivot, plus a grain warehouse, grain dryer, silo bag, grain train, cattle corral, cattle truck, coffee drying yard and storehouse, a seedling nursery and rural roadside buildings (shop, chapel, school and tire repair shop). They are the same models used in the fields and roads of the rally game **Kaltror Rally**, assembled by the game's own code. Generic designs with no manufacturer branding; signs are blank.
@@ -103,8 +105,8 @@
 
 | Preview | Model | Description | Triangles | Size (W × H × D) | File |
 |---|---|---|---|---|---|
-| <img src="previas/aviao_agricola.png" width="120" alt="Crop duster plane"> | **Crop duster plane**<br>[`aviao_agricola.glb`](modelos/aviao_agricola.glb) | Low-wing 13 m single-seat spray plane, hopper ahead of the cockpit, spray boom on the trailing edge, fixed landing gear and the propeller as a disc | 748 | 13.3 × 3.6 × 9.5 m | 97.9 KB |
-| <img src="previas/drone_de_pulverizacao.png" width="120" alt="Spraying drone"> | **Spraying drone**<br>[`drone_de_pulverizacao.glb`](modelos/drone_de_pulverizacao.glb) | Six-rotor drone with tank, spray bar and landing legs | 796 | 2.7 × 0.9 × 3.0 m | 104.1 KB |
+| <img src="previas/aviao_agricola.png" width="120" alt="Crop duster plane"> | **Crop duster plane**<br>[`aviao_agricola.glb`](modelos/aviao_agricola.glb) | Low-wing 13 m single-seat spray plane, hopper ahead of the cockpit, spray boom on the trailing edge, fixed landing gear and a two-blade propeller with yellow tips | 772 | 13.3 × 3.6 × 9.5 m | 100.9 KB |
+| <img src="previas/drone_de_pulverizacao.png" width="120" alt="Spraying drone"> | **Spraying drone**<br>[`drone_de_pulverizacao.glb`](modelos/drone_de_pulverizacao.glb) | Six-rotor drone with two-blade propellers, tank, spray bar and landing legs | 844 | 2.7 × 0.9 × 3.0 m | 110.3 KB |
 
 ## Rural roadside
 

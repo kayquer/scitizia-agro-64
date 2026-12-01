@@ -1053,11 +1053,11 @@
    "id": "aviao_agricola",
    "nome": "Avião agrícola",
    "secao": "Aéreo",
-   "descricao": "Avião de pulverização de asa baixa de 13 m, um assento, tanque na frente da cabine, barra de bicos no bordo de fuga, trem de pouso fixo e hélice como disco",
+   "descricao": "Avião de pulverização de asa baixa de 13 m, um assento, tanque na frente da cabine, barra de bicos no bordo de fuga, trem de pouso fixo e hélice de duas pás com as pontas amarelas",
    "el": 0.3,
    "arq": "aviao_agricola",
-   "triangulos": 748,
-   "kb": 97.9,
+   "triangulos": 772,
+   "kb": 100.9,
    "materiaisExportados": 0,
    "caixa": [
     13.26,
@@ -1075,16 +1075,16 @@
    "id": "drone_de_pulverizacao",
    "nome": "Drone de pulverização",
    "secao": "Aéreo",
-   "descricao": "Drone de seis rotores com tanque, barra de bicos e pernas de pouso",
+   "descricao": "Drone de seis rotores de duas pás com tanque, barra de bicos e pernas de pouso",
    "el": 0.4,
    "arq": "drone_de_pulverizacao",
-   "triangulos": 796,
-   "kb": 104.1,
+   "triangulos": 844,
+   "kb": 110.3,
    "materiaisExportados": 0,
    "caixa": [
-    2.739,
-    0.908,
-    3.02
+    2.653,
+    0.93,
+    3.003
    ],
    "base": 0,
    "materiais": [

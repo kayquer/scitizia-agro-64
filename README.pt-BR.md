@@ -2,6 +2,8 @@
 
 🇧🇷 Português · **🇬🇧 [Read in English](README.md)**
 
+![Capa: usina de cana, treminhão, colhedoras, trator, pulverizador, pivô central, avião agrícola e drone low poly sobre a grama](docs/capa-agro-64.jpg)
+
 ![Mosaico com os 34 modelos do pacote](docs/todos.jpg)
 
 **Scitizia: agro 64 bits** é um pacote gratuito de 34 modelos low poly do agro brasileiro, com o visual retrô dos consoles de 64 bits: a usina de cana, o treminhão canavieiro, a colhedora de cana e o transbordo, a colhedora de grãos, a carreta graneleira, o trator com plantadeira, o pulverizador autopropelido, o avião agrícola, o drone de pulverização e o pivô central, além de armazém, secador, silo-bolsa, trem graneleiro, curral, caminhão boiadeiro, terreiro e tulha de café, viveiro de mudas e a beira de estrada rural (venda, capela, escola e borracharia). São os mesmos modelos das lavouras e estradas do jogo de rali **Kaltror Rally**, montados pelo próprio código do jogo. Nomes genéricos, sem marca de fabricante; placas em branco.
@@ -103,8 +105,8 @@
 
 | Prévia | Modelo | Descrição | Triângulos | Tamanho (L × A × P) | Arquivo |
 |---|---|---|---|---|---|
-| <img src="previas/aviao_agricola.png" width="120" alt="Avião agrícola"> | **Avião agrícola**<br>[`aviao_agricola.glb`](modelos/aviao_agricola.glb) | Avião de pulverização de asa baixa de 13 m, um assento, tanque na frente da cabine, barra de bicos no bordo de fuga, trem de pouso fixo e hélice como disco | 748 | 13,3 × 3,6 × 9,5 m | 97,9 KB |
-| <img src="previas/drone_de_pulverizacao.png" width="120" alt="Drone de pulverização"> | **Drone de pulverização**<br>[`drone_de_pulverizacao.glb`](modelos/drone_de_pulverizacao.glb) | Drone de seis rotores com tanque, barra de bicos e pernas de pouso | 796 | 2,7 × 0,9 × 3,0 m | 104,1 KB |
+| <img src="previas/aviao_agricola.png" width="120" alt="Avião agrícola"> | **Avião agrícola**<br>[`aviao_agricola.glb`](modelos/aviao_agricola.glb) | Avião de pulverização de asa baixa de 13 m, um assento, tanque na frente da cabine, barra de bicos no bordo de fuga, trem de pouso fixo e hélice de duas pás com as pontas amarelas | 772 | 13,3 × 3,6 × 9,5 m | 100,9 KB |
+| <img src="previas/drone_de_pulverizacao.png" width="120" alt="Drone de pulverização"> | **Drone de pulverização**<br>[`drone_de_pulverizacao.glb`](modelos/drone_de_pulverizacao.glb) | Drone de seis rotores de duas pás com tanque, barra de bicos e pernas de pouso | 844 | 2,7 × 0,9 × 3,0 m | 110,3 KB |
 
 ## Beira de estrada rural
 
