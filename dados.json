@@ -1,0 +1,1307 @@
+{
+ "itens": [
+  {
+   "id": "usina_de_cana",
+   "nome": "Usina de cana",
+   "secao": "Cana",
+   "descricao": "Usina de açúcar e etanol: moenda em galpão comprido, caldeira com duas chaminés de tijolo, destilaria com tanques e colunas, pilha de bagaço com a esteira e um reboque de cana na mesa alimentadora",
+   "el": 0.45,
+   "arq": "usina_de_cana",
+   "triangulos": 5428,
+   "kb": 717.7,
+   "materiaisExportados": 5,
+   "caixa": [
+    59.1,
+    44.6,
+    38.1
+   ],
+   "base": -0.6,
+   "materiais": [
+    "chapa",
+    "liso",
+    "metal",
+    "pneu",
+    "lona",
+    "palha"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 6
+  },
+  {
+   "id": "caminhao_canavieiro",
+   "nome": "Caminhão canavieiro (treminhão)",
+   "secao": "Cana",
+   "descricao": "Cavalo mecânico com dois reboques de gaiola carregados de cana picada, montado inteiro (26 m)",
+   "el": 0.3,
+   "arq": "caminhao_canavieiro",
+   "triangulos": 8364,
+   "kb": 1093.8,
+   "materiaisExportados": 5,
+   "caixa": [
+    2.98,
+    4.137,
+    25.9
+   ],
+   "base": 0.013,
+   "materiais": [
+    "metal",
+    "liso",
+    "vidro",
+    "luz",
+    "xadrez",
+    "pneu",
+    "lona"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 7
+  },
+  {
+   "id": "colhedora_de_cana",
+   "nome": "Colhedora de cana",
+   "secao": "Cana",
+   "descricao": "Colhedora de esteiras com divisores de linha em espiral, cortador de pontas, cabine na frente, extrator de palha e o elevador de descarga para o lado direito",
+   "el": 0.3,
+   "arq": "colhedora_de_cana",
+   "triangulos": 1046,
+   "kb": 144.6,
+   "materiaisExportados": 3,
+   "caixa": [
+    4.76,
+    5.545,
+    10.95
+   ],
+   "base": 0.005,
+   "materiais": [
+    "pneu",
+    "metal",
+    "vidro",
+    "liso",
+    "luz"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "transbordo_de_cana",
+   "nome": "Transbordo de cana",
+   "secao": "Cana",
+   "descricao": "Trator puxando o carrinho alto de caçamba basculante cheio de cana, que acompanha a colhedora",
+   "el": 0.3,
+   "arq": "transbordo_de_cana",
+   "triangulos": 3046,
+   "kb": 408.2,
+   "materiaisExportados": 5,
+   "caixa": [
+    3.2,
+    3.387,
+    9.9
+   ],
+   "base": 0.013,
+   "materiais": [
+    "pneu",
+    "metal",
+    "liso",
+    "xadrez",
+    "vidro",
+    "luz",
+    "lona"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 7
+  },
+  {
+   "id": "colhedora_de_graos",
+   "nome": "Colhedora de grãos",
+   "secao": "Grãos",
+   "descricao": "Colhedora com plataforma de 9,2 m e molinete na frente, tanque de grãos em cima e o tubo descarregador dobrado no lado",
+   "el": 0.3,
+   "arq": "colhedora_de_graos",
+   "triangulos": 1604,
+   "kb": 216.5,
+   "materiaisExportados": 3,
+   "caixa": [
+    9.3,
+    4.986,
+    9.47
+   ],
+   "base": 0.014,
+   "materiais": [
+    "pneu",
+    "metal",
+    "liso",
+    "vidro",
+    "luz"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "colhedora_de_graos_descarregando",
+   "nome": "Colhedora de grãos descarregando",
+   "secao": "Grãos",
+   "descricao": "A mesma colhedora com o tubo descarregador aberto para a esquerda",
+   "el": 0.3,
+   "arq": "colhedora_de_graos_descarregando",
+   "triangulos": 1604,
+   "kb": 216.6,
+   "materiaisExportados": 3,
+   "caixa": [
+    10.286,
+    4.986,
+    9.47
+   ],
+   "base": 0.014,
+   "materiais": [
+    "pneu",
+    "metal",
+    "liso",
+    "vidro",
+    "luz"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "carreta_graneleira",
+   "nome": "Trator com carreta graneleira",
+   "secao": "Grãos",
+   "descricao": "Trator puxando a carreta graneleira de transbordo, com a rosca de descarga e a lona",
+   "el": 0.3,
+   "arq": "carreta_graneleira",
+   "triangulos": 2406,
+   "kb": 325.7,
+   "materiaisExportados": 5,
+   "caixa": [
+    3.65,
+    4.031,
+    10.543
+   ],
+   "base": 0.013,
+   "materiais": [
+    "pneu",
+    "metal",
+    "liso",
+    "xadrez",
+    "vidro",
+    "luz",
+    "lona"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 7
+  },
+  {
+   "id": "armazem_graneleiro",
+   "nome": "Armazém graneleiro",
+   "secao": "Grãos",
+   "descricao": "Armazém de chapa galvanizada de 20 × 12 m com telhado de duas águas, portões de correr, ventiladores no alto, moega coberta na frente e a correia subindo pelo lado",
+   "el": 0.4,
+   "arq": "armazem_graneleiro",
+   "triangulos": 1792,
+   "kb": 242,
+   "materiaisExportados": 4,
+   "caixa": [
+    21.35,
+    12,
+    14.944
+   ],
+   "base": -1.9,
+   "materiais": [
+    "chapa",
+    "metal",
+    "liso",
+    "xadrez",
+    "pedra"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "secador_de_graos",
+   "nome": "Secador de grãos",
+   "secao": "Grãos",
+   "descricao": "Coluna do secador com faixas e coifa, elevador de canecas com as bicas, silo-pulmão ao lado e a fornalha de lenha com a chaminé",
+   "el": 0.3,
+   "arq": "secador_de_graos",
+   "triangulos": 740,
+   "kb": 106.7,
+   "materiaisExportados": 4,
+   "caixa": [
+    10.54,
+    18.35,
+    6.7
+   ],
+   "base": -0.4,
+   "materiais": [
+    "liso",
+    "chapa",
+    "metal",
+    "madeira",
+    "pedra"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "silo_bolsa",
+   "nome": "Silo-bolsa",
+   "secao": "Grãos",
+   "descricao": "Bolsa de plástico branco comprida, deitada no chão, com as marcas da dobra e a terra encostada",
+   "el": 0.45,
+   "arq": "silo_bolsa",
+   "triangulos": 780,
+   "kb": 105.4,
+   "materiaisExportados": 1,
+   "caixa": [
+    26.3,
+    2.7,
+    3
+   ],
+   "base": -0.4,
+   "materiais": [
+    "lona",
+    "liso"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 2
+  },
+  {
+   "id": "trem_graneleiro",
+   "nome": "Trem graneleiro",
+   "secao": "Grãos",
+   "descricao": "Locomotiva diesel de capô comprido e três vagões hopper com a carga de grão, sobre bitola de 1,6 m (58 m)",
+   "el": 0.3,
+   "arq": "trem_graneleiro",
+   "triangulos": 1852,
+   "kb": 247.3,
+   "materiaisExportados": 3,
+   "caixa": [
+    3.09,
+    4.527,
+    59.342
+   ],
+   "base": 0.023,
+   "materiais": [
+    "metal",
+    "chapa",
+    "liso",
+    "lona"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 4
+  },
+  {
+   "id": "curral",
+   "nome": "Curral",
+   "secao": "Pecuária",
+   "descricao": "Curral de tábuas de 16 × 12 m com divisão, porteira aberta, brete com tronco coberto, embarcadouro, cocho de sal e bebedouro",
+   "el": 0.55,
+   "arq": "curral",
+   "triangulos": 1880,
+   "kb": 253.6,
+   "materiaisExportados": 4,
+   "caixa": [
+    20.887,
+    3.56,
+    14.787
+   ],
+   "base": -0.15,
+   "materiais": [
+    "liso",
+    "madeira",
+    "chapa",
+    "metal",
+    "pedra"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "caminhao_boiadeiro",
+   "nome": "Caminhão boiadeiro",
+   "secao": "Pecuária",
+   "descricao": "Caminhão de carroceria de grades de tábuas com as portas de trás",
+   "el": 0.3,
+   "arq": "caminhao_boiadeiro",
+   "triangulos": 4056,
+   "kb": 537.8,
+   "materiaisExportados": 5,
+   "caixa": [
+    2.98,
+    4.137,
+    13.75
+   ],
+   "base": 0.013,
+   "materiais": [
+    "metal",
+    "liso",
+    "vidro",
+    "luz",
+    "xadrez",
+    "pneu",
+    "madeira"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 7
+  },
+  {
+   "id": "cocho_de_sal",
+   "nome": "Cocho de sal",
+   "secao": "Pecuária",
+   "descricao": "Cocho de madeira coberto para o sal do gado",
+   "el": 0.4,
+   "arq": "cocho_de_sal",
+   "triangulos": 116,
+   "kb": 21,
+   "materiaisExportados": 2,
+   "caixa": [
+    3.4,
+    1.976,
+    1.596
+   ],
+   "base": 0,
+   "materiais": [
+    "madeira",
+    "liso",
+    "chapa"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 3
+  },
+  {
+   "id": "porteira_de_fazenda",
+   "nome": "Porteira de fazenda",
+   "secao": "Pecuária",
+   "descricao": "Porteira de cinco tábuas com o Z, aberta para fora, mourões e o começo das cercas de arame",
+   "el": 0.35,
+   "arq": "porteira_de_fazenda",
+   "triangulos": 236,
+   "kb": 34.8,
+   "materiaisExportados": 1,
+   "caixa": [
+    5.6,
+    2.15,
+    4.086
+   ],
+   "base": 0,
+   "materiais": [
+    "liso",
+    "madeira"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 2
+  },
+  {
+   "id": "mata_burro",
+   "nome": "Mata-burro",
+   "secao": "Pecuária",
+   "descricao": "Fosso com trilhos atravessados, vigas de concreto e as alas brancas",
+   "el": 0.45,
+   "arq": "mata_burro",
+   "triangulos": 420,
+   "kb": 57.7,
+   "materiaisExportados": 1,
+   "caixa": [
+    5.35,
+    1.45,
+    2.95
+   ],
+   "base": -0.45,
+   "materiais": [
+    "liso",
+    "metal"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 2
+  },
+  {
+   "id": "terreiro_de_cafe",
+   "nome": "Terreiro de café",
+   "secao": "Café",
+   "descricao": "Terreiro de cimento com o café secando em faixas e leiras, lona preta dobrada e rodo de madeira",
+   "el": 0.6,
+   "arq": "terreiro_de_cafe",
+   "triangulos": 688,
+   "kb": 99.4,
+   "materiaisExportados": 3,
+   "caixa": [
+    22,
+    3.525,
+    14
+   ],
+   "base": -1.9,
+   "materiais": [
+    "liso",
+    "lona",
+    "madeira",
+    "pedra"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 4
+  },
+  {
+   "id": "terreiro_vazio",
+   "nome": "Terreiro vazio",
+   "secao": "Café",
+   "descricao": "O mesmo terreiro sem café (época das águas): o cimento, o rodo e a lona dobrada",
+   "el": 0.6,
+   "arq": "terreiro_vazio",
+   "triangulos": 532,
+   "kb": 76.5,
+   "materiaisExportados": 2,
+   "caixa": [
+    22,
+    3.525,
+    14
+   ],
+   "base": -1.9,
+   "materiais": [
+    "liso",
+    "lona",
+    "pedra"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 3
+  },
+  {
+   "id": "secador_de_cafe",
+   "nome": "Secador de café",
+   "secao": "Café",
+   "descricao": "Secador rotativo de chapa no cavalete sob telheiro de duas águas, fornalha de tijolo com chaminé, moega de carga e sacos de café",
+   "el": 0.35,
+   "arq": "secador_de_cafe",
+   "triangulos": 1036,
+   "kb": 145,
+   "materiaisExportados": 4,
+   "caixa": [
+    9,
+    5.5,
+    7.068
+   ],
+   "base": 0,
+   "materiais": [
+    "liso",
+    "chapa",
+    "metal",
+    "madeira",
+    "lona"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "tulha",
+   "nome": "Tulha",
+   "secao": "Café",
+   "descricao": "Tulha de café com porão de pedra, andar de tábuas, escada de fora e sacos empilhados",
+   "el": 0.35,
+   "arq": "tulha",
+   "triangulos": 1548,
+   "kb": 212.2,
+   "materiaisExportados": 4,
+   "caixa": [
+    9.8,
+    9.622,
+    10.306
+   ],
+   "base": -1.9,
+   "materiais": [
+    "madeira",
+    "chapa",
+    "liso",
+    "lona",
+    "pedra"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "viveiro_de_mudas",
+   "nome": "Viveiro de mudas",
+   "secao": "Mudas",
+   "descricao": "Viveiro de sombrite com estrutura de madeira, canteiros suspensos de tubetes com mudas e caixa d'água de fibra na torre",
+   "el": 0.45,
+   "arq": "viveiro_de_mudas",
+   "triangulos": 3428,
+   "kb": 449.6,
+   "materiaisExportados": 2,
+   "caixa": [
+    22.52,
+    5.45,
+    9.9
+   ],
+   "base": 0,
+   "materiais": [
+    "liso",
+    "lona",
+    "madeira"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 3
+  },
+  {
+   "id": "talhao_de_mudas",
+   "nome": "Talhão de mudas",
+   "secao": "Mudas",
+   "descricao": "Solo preparado com as linhas de mudas de eucalipto recém-plantadas em nível",
+   "el": 0.6,
+   "arq": "talhao_de_mudas",
+   "triangulos": 880,
+   "kb": 118.4,
+   "materiaisExportados": 1,
+   "caixa": [
+    24,
+    1.06,
+    18
+   ],
+   "base": -0.05,
+   "materiais": [
+    "lona",
+    "liso"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 2
+  },
+  {
+   "id": "trator_com_plantadeira",
+   "nome": "Trator com plantadeira",
+   "secao": "Máquinas",
+   "descricao": "Trator de rodas puxando a plantadeira dobrada para o transporte (3,4 m)",
+   "el": 0.3,
+   "arq": "trator_com_plantadeira",
+   "triangulos": 2994,
+   "kb": 398.1,
+   "materiaisExportados": 4,
+   "caixa": [
+    3.4,
+    2.9,
+    8.68
+   ],
+   "base": 0,
+   "materiais": [
+    "pneu",
+    "metal",
+    "liso",
+    "xadrez",
+    "vidro",
+    "luz"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 6
+  },
+  {
+   "id": "trator_com_plantadeira_aberta",
+   "nome": "Trator com plantadeira aberta",
+   "secao": "Máquinas",
+   "descricao": "O mesmo trator com a plantadeira aberta para o plantio: 9 linhas em 4,5 m, caixa de adubo e rodas de apoio",
+   "el": 0.35,
+   "arq": "trator_com_plantadeira_aberta",
+   "triangulos": 3730,
+   "kb": 493,
+   "materiaisExportados": 4,
+   "caixa": [
+    9,
+    2.9,
+    8.68
+   ],
+   "base": 0,
+   "materiais": [
+    "pneu",
+    "metal",
+    "liso",
+    "xadrez",
+    "vidro",
+    "luz"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 6
+  },
+  {
+   "id": "pulverizador_autopropelido",
+   "nome": "Pulverizador autopropelido",
+   "secao": "Máquinas",
+   "descricao": "Pulverizador de rodas altas com cabine na frente, tanque branco e a barra dobrada nos lados",
+   "el": 0.3,
+   "arq": "pulverizador_autopropelido",
+   "triangulos": 1640,
+   "kb": 220,
+   "materiaisExportados": 3,
+   "caixa": [
+    3.28,
+    4.047,
+    6.1
+   ],
+   "base": 0.023,
+   "materiais": [
+    "pneu",
+    "metal",
+    "liso",
+    "vidro"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 4
+  },
+  {
+   "id": "pulverizador_barra_aberta",
+   "nome": "Pulverizador com a barra aberta",
+   "secao": "Máquinas",
+   "descricao": "O mesmo pulverizador com a barra treliçada aberta (30 m)",
+   "el": 0.45,
+   "arq": "pulverizador_barra_aberta",
+   "triangulos": 1764,
+   "kb": 236,
+   "materiaisExportados": 3,
+   "caixa": [
+    30.002,
+    4.047,
+    6
+   ],
+   "base": 0.023,
+   "materiais": [
+    "pneu",
+    "metal",
+    "liso",
+    "vidro"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 4
+  },
+  {
+   "id": "pivo_central",
+   "nome": "Pivô central (um lance)",
+   "secao": "Máquinas",
+   "descricao": "Torre central, um lance de 50 m com a treliça e os aspersores pendurados, torre móvel de duas rodas e o balanço de 12 m (o braço corre em +X)",
+   "el": 0.35,
+   "arq": "pivo_central",
+   "triangulos": 692,
+   "kb": 94,
+   "materiaisExportados": 0,
+   "caixa": [
+    63.545,
+    4.621,
+    4.76
+   ],
+   "base": -0.021,
+   "materiais": [
+    "liso"
+   ],
+   "texturas": [],
+   "malhas": 4
+  },
+  {
+   "id": "aviao_agricola",
+   "nome": "Avião agrícola",
+   "secao": "Aéreo",
+   "descricao": "Avião de pulverização de asa baixa de 13 m, um assento, tanque na frente da cabine, barra de bicos no bordo de fuga, trem de pouso fixo e hélice como disco",
+   "el": 0.3,
+   "arq": "aviao_agricola",
+   "triangulos": 748,
+   "kb": 97.9,
+   "materiaisExportados": 0,
+   "caixa": [
+    13.26,
+    3.576,
+    9.509
+   ],
+   "base": 0,
+   "materiais": [
+    "liso"
+   ],
+   "texturas": [],
+   "malhas": 1
+  },
+  {
+   "id": "drone_de_pulverizacao",
+   "nome": "Drone de pulverização",
+   "secao": "Aéreo",
+   "descricao": "Drone de seis rotores com tanque, barra de bicos e pernas de pouso",
+   "el": 0.4,
+   "arq": "drone_de_pulverizacao",
+   "triangulos": 796,
+   "kb": 104.1,
+   "materiaisExportados": 0,
+   "caixa": [
+    2.739,
+    0.908,
+    3.02
+   ],
+   "base": 0,
+   "materiais": [
+    "liso"
+   ],
+   "texturas": [],
+   "malhas": 1
+  },
+  {
+   "id": "venda_de_beira",
+   "nome": "Venda de beira de estrada",
+   "secao": "Beira de estrada rural",
+   "descricao": "Venda com varanda coberta, balcão aberto, placa lisa, moenda de caldo de cana, feixe de cana, banco e tambores",
+   "el": 0.4,
+   "arq": "venda_de_beira",
+   "triangulos": 1092,
+   "kb": 152.1,
+   "materiaisExportados": 4,
+   "caixa": [
+    8.074,
+    6.554,
+    9.141
+   ],
+   "base": -1.9,
+   "materiais": [
+    "liso",
+    "chapa",
+    "madeira",
+    "metal",
+    "pedra"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "capela",
+   "nome": "Capela",
+   "secao": "Beira de estrada rural",
+   "descricao": "Capela rural com torre do sino, porta em arco, cruz e o cruzeiro no adro",
+   "el": 0.35,
+   "arq": "capela",
+   "triangulos": 1068,
+   "kb": 149,
+   "materiaisExportados": 4,
+   "caixa": [
+    6.89,
+    13.05,
+    12.173
+   ],
+   "base": -1.9,
+   "materiais": [
+    "liso",
+    "chapa",
+    "metal",
+    "madeira",
+    "pedra"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "escola_rural",
+   "nome": "Escola rural",
+   "secao": "Beira de estrada rural",
+   "descricao": "Escola de uma sala com varanda, janelas, mastro e portão do pátio",
+   "el": 0.4,
+   "arq": "escola_rural",
+   "triangulos": 1468,
+   "kb": 200.6,
+   "materiaisExportados": 4,
+   "caixa": [
+    14.8,
+    9,
+    13.255
+   ],
+   "base": -1.9,
+   "materiais": [
+    "liso",
+    "chapa",
+    "madeira",
+    "metal",
+    "pedra"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "borracharia",
+   "nome": "Borracharia",
+   "secao": "Beira de estrada rural",
+   "descricao": "Galpão aberto de alvenaria com cobertura de chapa, pilhas de pneus, compressor, tambor e placa de pneu pintado",
+   "el": 0.4,
+   "arq": "borracharia",
+   "triangulos": 3900,
+   "kb": 513.1,
+   "materiaisExportados": 4,
+   "caixa": [
+    8.254,
+    5.799,
+    7.177
+   ],
+   "base": -1.9,
+   "materiais": [
+    "liso",
+    "chapa",
+    "pneu",
+    "metal",
+    "pedra"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "placa_de_fazenda",
+   "nome": "Placa de fazenda",
+   "secao": "Beira de estrada rural",
+   "descricao": "Placa de entrada de fazenda em branco, sobre dois mourões",
+   "el": 0.25,
+   "arq": "placa_de_fazenda",
+   "triangulos": 104,
+   "kb": 17.7,
+   "materiaisExportados": 1,
+   "caixa": [
+    3.8,
+    3.2,
+    0.41
+   ],
+   "base": 0,
+   "materiais": [
+    "liso",
+    "madeira"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 2
+  }
+ ],
+ "capa": [
+  "colhedora_de_cana",
+  "caminhao_canavieiro",
+  "aviao_agricola",
+  "pulverizador_autopropelido",
+  "colhedora_de_graos",
+  "secador_de_graos"
+ ],
+ "titulo": "Scitizia: agro 64 bits",
+ "subtitulo": "34 modelos low poly: máquinas, usina, armazéns e currais · CC0"
+}
