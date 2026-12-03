@@ -1,6 +1,6 @@
 # Scitizia: 64-bit agro — 34 low poly Brazilian farm models in glTF/GLB (CC0)
 
-🇬🇧 English · **🇧🇷 [Leia em português](README.pt-BR.md)**
+🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
 ![Cover: low poly sugarcane mill, road train, harvesters, tractor, sprayer, center pivot, crop duster plane and drone on grass](docs/capa-agro-64.jpg)
 

@@ -1,6 +1,6 @@
 # Scitizia: agro 64 bits — 34 modelos low poly do campo brasileiro em glTF/GLB (CC0)
 
-🇧🇷 Português · **🇬🇧 [Read in English](README.md)**
+🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
 
 ![Capa: usina de cana, treminhão, colhedoras, trator, pulverizador, pivô central, avião agrícola e drone low poly sobre a grama](docs/capa-agro-64.jpg)
 
