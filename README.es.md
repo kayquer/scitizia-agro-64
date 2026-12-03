@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descargar gratis en itch.io](https://kkyqr.itch.io/scitizia-agro-64)** (donación opcional)
+**[Descarga gratuita](https://kkyqr.itch.io/scitizia-agro-64)** (donación opcional)
 
 **Brazil Farm Low Poly** (Scitizia: agro 64 bits) es un paquete gratuito de **34 modelos low poly del campo brasileño**, con el aspecto retro de las consolas de 64 bits: caña de azúcar, granos, ganado, café, plantones, maquinaria agrícola, fumigación aérea y el borde de la carretera rural. Son los modelos de los cultivos y caminos del juego de rally Kaltror Rally. Diseños genéricos, sin marcas; los carteles están en blanco.
 
